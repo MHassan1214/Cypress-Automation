@@ -15,8 +15,7 @@ describe('Testing Different Types of Alerts', () => {
     //   expect(txt).to.equal('Confirm pop up with OK and Cancel button'); // Expected confirmation text
     //   return true; // Accept the alert
     
-    // });
-    // cy.get("#demo").should('have.text','You clicked on OK!')
+    
 
     // Handling Prompt Alert
     cy.get('.elementor-element-d0c9145 > .elementor-widget-wrap > .elementor-element > .elementor-widget-container > center > button').click(); // Update according to actual button ID
